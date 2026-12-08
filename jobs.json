@@ -1,17 +1,221 @@
 {
-    "last_updated": "2026-12-07 05:52:10",
+    "last_updated": "2026-12-08 09:32:40",
     "jobs": [
         {
-            "title": "PhD In Multi-Physics Modelling of Atrial Fibrillation",
-            "company": "Eindhoven University of Technology",
+            "title": "Product Owner Consumer Imaging",
+            "company": "Eyeo",
             "location": "Eindhoven",
             "province": "Province of Noord-Brabant",
             "region": "Brainport Eindhoven region",
-            "date": "2026-12-06",
+            "date": "2026-12-07",
             "language": "en",
             "featured": false,
-            "url": "https://www.academictransfer.com/en/jobs/366166/phd-in-multi-physics-modelling-of-atrial-fibrillation-and-thrombus-formation/",
-            "description": "Atrial fibrillation (AF) is the most prevalent sustained cardiac arrhythmia and a major risk factor for ischaemic stroke. During AF, disorganised electrical activation impairs atrial contraction. This alters the haemodynamics of the atria, producing regions of low velocity and long blood residence time, particularly in the left atrial appendage, where most AF-related thrombi originate. Inversely,"
+            "url": "https://eyeo-imaging.com/vacancies/product-owner-consumer-imaging/",
+            "description": "We are seeking a technically strong Product Owner with deep expertise in CMOS image sensor and camera system engineering. You will be responsible for translating customer requirements into technically feasible specifications and guiding the development of integrated camera systems that leverage eyeo's proprietary sensor technology. In this role, you will own the target product or product line"
+        },
+        {
+            "title": "Camera Application Engineer",
+            "company": "Eyeo",
+            "location": "Eindhoven",
+            "province": "Province of Noord-Brabant",
+            "region": "Brainport Eindhoven region",
+            "date": "2026-12-07",
+            "language": "en",
+            "featured": false,
+            "url": "https://eyeo-imaging.com/vacancies/senior-application-engineer/",
+            "description": "As Senior Application Engineer at eyeo, you will play a key role in bringing eyeo's breakthrough image sensor technology into real-world customer products and target-market applications. Your main purpose will be to help high-profile customer accounts successfully integrate, evaluate, tune, and industrialize camera systems based on eyeo's NCOS® color splitter technology. Acting as a technical bri"
+        },
+        {
+            "title": "(FDE)/ AI Solutions Engineer",
+            "company": "Jobgether",
+            "location": "Veldhoven",
+            "province": "Province of Noord-Brabant",
+            "region": "Brainport Eindhoven region",
+            "date": "2026-12-07",
+            "language": "en",
+            "featured": false,
+            "url": "https://www.adzuna.nl/details/5992589944",
+            "description": "The Forward Deployed Engineer will work directly with clients to transform complex business challenges into practical, production-ready technology solutions. Combining software engineering, AI development, and system integration, this role bridges the gap between business requirements and technical implementation. You will design and build custom applications, APIs, integrations, and automat"
+        },
+        {
+            "title": "Team Lead TF Tool Cabin",
+            "company": "ASML",
+            "location": "Veldhoven",
+            "province": "Province of Noord-Brabant",
+            "region": "Brainport Eindhoven region",
+            "date": "2026-12-07",
+            "language": "en",
+            "featured": false,
+            "url": "https://www.adzuna.nl/details/5992588396",
+            "description": "As an Operations Quality Team Lead, you will help ensure the availability, quality, and reliability of critical tools that support ASML's manufacturing operations in Veldhoven, the Netherlands. Your work directly contributes to the production of advanced semiconductor technology used around the world. In this role, you will lead a team responsible for tool handling, quality inspections, cleani"
+        },
+        {
+            "title": "Senior Wet Etch Engineer",
+            "company": "SMART Photonics",
+            "location": "Eindhoven",
+            "province": "Province of Noord-Brabant",
+            "region": "Brainport Eindhoven region",
+            "date": "2026-12-07",
+            "language": "en",
+            "featured": false,
+            "url": "https://www.adzuna.nl/details/5993037180",
+            "description": "As Senior Wet Etch Engineer you report to the Cluster Lead. You will: * Own the wet etch process: make sure all wet etch processes and tools are released on time, correctly qualified and in line with our safety guidelines. * Improve continuously: analyze existing processes and control systems (e.g. SPC, Cp/CpK) and turn the findings into higher efficiency, better yield and lower costs."
+        },
+        {
+            "title": "CNC Operator",
+            "company": "Westmore",
+            "location": "Eindhoven",
+            "province": "Province of Noord-Brabant",
+            "region": "Brainport Eindhoven region",
+            "date": "2026-12-07",
+            "language": "en",
+            "featured": false,
+            "url": "https://www.werk.nl/nl/vacatures/72631123",
+            "description": ""
+        },
+        {
+            "title": "Supervisor CNC Production",
+            "company": "Westmore",
+            "location": "Eindhoven",
+            "province": "Province of Noord-Brabant",
+            "region": "Brainport Eindhoven region",
+            "date": "2026-12-07",
+            "language": "en",
+            "featured": false,
+            "url": "https://www.werk.nl/nl/vacatures/72631128",
+            "description": "Supervisor CNC Production | Day Shift | Lead a Growing High-Tech Department Eindhoven €3.700 - €4.500 per maand Senior Full-time Other professions Lead the CNC department within a high-tech production environment. Manage a team of 15 employees, coach and develop them, and ensure optimal performance, safety, and quality. Take the lead in improvement projects and contribute to"
+        },
+        {
+            "title": "CNC Operator",
+            "company": "Westmore",
+            "location": "Eindhoven",
+            "province": "Province of Noord-Brabant",
+            "region": "Brainport Eindhoven region",
+            "date": "2026-12-07",
+            "language": "en",
+            "featured": false,
+            "url": "https://www.werk.nl/nl/vacatures/72631242",
+            "description": "As a CNC Operator Milling/Turning at level 1 or 2, you work independently to produce plastic precision components (single pieces, small to medium series). You determine the correct work order based on technical drawings and operate either a milling or turning machine. Setting up, clamping workpieces, and checking product output are at the core of your responsibilities. Your typical day involves"
+        },
+        {
+            "title": "MIG/MAG Welder",
+            "company": "Westmore",
+            "location": "Eindhoven",
+            "province": "Province of Noord-Brabant",
+            "region": "Brainport Eindhoven region",
+            "date": "2026-12-07",
+            "language": "en",
+            "featured": false,
+            "url": "https://www.werk.nl/nl/vacatures/72631229",
+            "description": "MIG/MAG Welder | Welding and Robot Programming | Combine Craftsmanship with Modern Technology Hapert €3.000 - €3.500 per maand Medium , Senior Full-time Welding/Sheet metal work Are you an experienced MIG/MAG welder who also wants to program welding robots? Work with modern techniques, create impressive metal structures, and grow further in your career. Curious? Read on and d"
+        },
+        {
+            "title": "ALL-Round Technical Employee (Installation & Assembly)",
+            "company": "Westmore",
+            "location": "Helmond",
+            "province": "Province of Noord-Brabant",
+            "region": "Brainport Eindhoven region",
+            "date": "2026-12-07",
+            "language": "en",
+            "featured": false,
+            "url": "https://www.werk.nl/nl/vacatures/72631127",
+            "description": "As an all-round technical employee, you are responsible for customizing, installing, adjusting, and checking air handling systems. You work on a range of projects in both utility and residential construction, translating assembly drawings and technical diagrams into practical solutions. On an average day, you might be: - Customizing, installing, and assembling air handling systems - Adjusting a"
+        },
+        {
+            "title": "Operator",
+            "company": "Xelvin",
+            "location": "Eindhoven",
+            "province": "Province of Noord-Brabant",
+            "region": "Brainport Eindhoven region",
+            "date": "2026-12-07",
+            "language": "en",
+            "featured": false,
+            "url": "https://www.werk.nl/nl/vacatures/72633178",
+            "description": "For a manufacturing company in the Den Bosch region, we are looking for a technically minded Operator. In this role, you and your colleagues will be responsible for ensuring a smooth and efficient production process. You will operate various machines and installations, monitor product quality and intervene when technical issues arise. You will have a good level of independence and work as part of"
+        },
+        {
+            "title": "Quality Assurance Engineer Job",
+            "company": "Precision Partner",
+            "location": "Eindhoven",
+            "province": "Province of Noord-Brabant",
+            "region": "Brainport Eindhoven region",
+            "date": "2026-12-07",
+            "language": "en",
+            "featured": false,
+            "url": "https://www.werk.nl/nl/vacatures/72633273",
+            "description": "Quality Assurance Engineer, day shift, in Eindhoven. First point of contact for customers on quality, handling complaints according to 8D and drawing up quality plans for new products. Plus 38 days off a year."
+        },
+        {
+            "title": "Internship",
+            "company": "NPS Driven",
+            "location": "Eindhoven",
+            "province": "Province of Noord-Brabant",
+            "region": "Brainport Eindhoven region",
+            "date": "2026-12-07",
+            "language": "en",
+            "featured": false,
+            "url": "https://www.nationalevacaturebank.nl/vacature/18640a41-f169-4df8-a48e-86faa78393e9/internship",
+            "description": "Marine applications, such as inland waterway vessels, operate under widely varying duty cycles and load conditions. Understanding these load profiles is essential for determining the potential for hybridization or electrification and the resulting battery power, capacity and system architecture required to convert diesel-powered systems. In this internship, you will analyze data from variou"
+        },
+        {
+            "title": "Software Test Engineer",
+            "company": "Sioux",
+            "location": "Eindhoven",
+            "province": "Province of Noord-Brabant",
+            "region": "Brainport Eindhoven region",
+            "date": "2026-12-07",
+            "language": "en",
+            "featured": false,
+            "url": "https://vacancy.sioux.eu/vacancies/vacancy_senior_software_test_engineer_357275_31.html",
+            "description": "From our office in Eindhoven and sometimes at our clients' premises you like to keep yourself busy with: * Writing clear, thorough tests based on the plan and requirements. * Finding ways to automate tests for speed and efficiency. * Performing both manual and automated testing, then write down what you find. * Documenting issues in detail and team up with developers to fix the"
+        },
+        {
+            "title": "Internship",
+            "company": "NPS Driven",
+            "location": "Eindhoven",
+            "province": "Province of Noord-Brabant",
+            "region": "Brainport Eindhoven region",
+            "date": "2026-12-07",
+            "language": "en",
+            "featured": false,
+            "url": "https://www.werk.nl/nl/vacatures/72631132",
+            "description": ""
+        },
+        {
+            "title": "CNC Miller",
+            "company": "Westmore",
+            "location": "Eindhoven",
+            "province": "Province of Noord-Brabant",
+            "region": "Brainport Eindhoven region",
+            "date": "2026-12-07",
+            "language": "en",
+            "featured": false,
+            "url": "https://www.werk.nl/nl/vacatures/72631199",
+            "description": "CNC Miller | 3-, 4-, and Optionally 5-Axis Milling | 2 Shifts | 20% Shift Allowance Hapert €3.400 - €4.000 per maand Medium , Senior Full-time Welding/Sheet metal work Are you an experienced CNC Miller who can independently program and set up machines? You'll work with 3- and 4-axis machining centers, possibly also 5-axis. You ensure product quality in a modern metalworking e"
+        },
+        {
+            "title": "Assembly Technician",
+            "company": "Westmore",
+            "location": "Eindhoven",
+            "province": "Province of Noord-Brabant",
+            "region": "Brainport Eindhoven region",
+            "date": "2026-12-07",
+            "language": "en",
+            "featured": false,
+            "url": "https://www.werk.nl/nl/vacatures/72631223",
+            "description": "As an Assembly Technician, you are responsible for assembling high-tech modules and cabinets destined for the semiconductor industry. You work precisely according to work instructions, both outside and inside a cleanroom. Due to the sensitive nature of the components, attention to detail is essential. You read and interpret wiring lists, instructions, and electrical diagrams, assemble parts into c"
+        },
+        {
+            "title": "Electronics Assembler",
+            "company": "Westmore",
+            "location": "Eindhoven",
+            "province": "Province of Noord-Brabant",
+            "region": "Brainport Eindhoven region",
+            "date": "2026-12-07",
+            "language": "en",
+            "featured": false,
+            "url": "https://www.werk.nl/nl/vacatures/72631249",
+            "description": "As a PCB Assembler, you work on electronic circuit boards used in high-tech machines and systems. You independently assemble and solder electronic components based on drawings and work instructions. You also disassemble circuit boards when parts need to be replaced and correct small deviations so that the circuit boards function properly again. A typical day includes: - Assembling and manually"
         },
         {
             "title": "Technical Project Manager - Robotics",
@@ -26,18 +230,6 @@
             "description": "Best, Netherlands, Voltijd NIEUW Are you ready to lead innovative robotics projects that are shaping the future of industrial automation? At Mujin, we're transforming manufacturing and logistics through intelligent robotics powered by MujinOS. As our business continues to grow across Europe, we're looking for a Technical Project Manager - Robotics to lead the successful delivery of robot"
         },
         {
-            "title": "CP Quality Inspector Assistant",
-            "company": "Getinge",
-            "location": "Eindhoven",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-12-06",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.careerjet.nl/jobad/nlabe16ba9ed2149f0a3d7200ef815e3ff",
-            "description": "As a CP Quality Inspector Assistant, you play a key role in ensuring the quality, safety, and reliability of cardiopulmonary products within our European Distribution Center in Eindhoven. You are responsible for inspecting, testing, reworking, relabeling, and monitoring products to ensure they meet the high standards required within the medical device industry. Working closely with Supply Chai"
-        },
-        {
             "title": "Project Lead | Logistics (9219887)",
             "company": "Yacht",
             "location": "Veldhoven",
@@ -48,18 +240,6 @@
             "featured": false,
             "url": "https://www.werk.nl/nl/vacatures/72621996",
             "description": ""
-        },
-        {
-            "title": "Department of Biomedical Engineering",
-            "company": "Eindhoven University of Technology",
-            "location": "Eindhoven",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-12-06",
-            "language": "en",
-            "featured": false,
-            "url": "https://euraxess.ec.europa.eu/jobs/485625",
-            "description": "Are you passionate about microscopy and its potential to transform healthcare? We invite applications for a fully funded PhD position on super-resolution microscopy of clinical biopsies for precision medicine within the Nanoscopy for Nanomedicine group in the Biomedical Engineering Department at Eindhoven University of Technology. This PhD project is embedded in BRIGHT, a EU-funded consortium, tha"
         },
         {
             "title": "Marketing Team Lead (B2G & B2B Enterprise)",
@@ -106,7 +286,7 @@
             "date": "2026-12-06",
             "language": "en",
             "featured": false,
-            "url": "https://www.careerjet.nl/jobad/nl507c9ec24eb584f846b76163a524a94e",
+            "url": "https://www.adzuna.nl/details/5992588709",
             "description": "In this role, you will work at the intersection of business and technology, using data to understand complex business challenges, uncover actionable insights, and support data-driven decision-making across ASML. At ASML, the Business Intelligence & Analytics (BI&A) team creates value from data by generating insights through advanced analytics or AI and industrializing analytical solutions acros"
         },
         {
@@ -144,18 +324,6 @@
             "featured": false,
             "url": "https://www.werk.nl/nl/vacatures/72629085",
             "description": "Looking for a stable job where you can stay active and work as part of a team? Join CleanLease in Eindhoven as a Production Worker and help ensure hospitals and healthcare facilities receive clean linen every day. What will you do? - Sort and process incoming laundry - Fold and prepare clean textiles - Prepare orders for delivery - Keep your workplace clean and organized - Supp"
-        },
-        {
-            "title": "Department of Biomedical Engineering",
-            "company": "Brainport",
-            "location": "Eindhoven",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-12-06",
-            "language": "en",
-            "featured": false,
-            "url": "https://euraxess.ec.europa.eu/jobs/485624",
-            "description": "Are you passionate about multidisciplinary research at the intersection of chemical biology and microscopy? We invite applications for a fully funded PhD position combining molecular probe development, biochemical workflows and super-resolution microscopy. The goal is to develop new analytical biosensing assays to study biomedically relevant nanoparticles. Information Nanoparticles are beco"
         },
         {
             "title": "Internship - Data Science\nInternship - Data Science",
@@ -322,7 +490,7 @@
             "date": "2026-12-05",
             "language": "en",
             "featured": false,
-            "url": "https://euraxess.ec.europa.eu/jobs/485627",
+            "url": "https://www.careerjet.nl/jobad/nle46c1787229452a703dcdbb7efee94b0",
             "description": "Are you a hands-on lab researcher that really wants to accelerate design capabilities, and get the maximum out of test campaigns and deep dive characterizations? At Eindhoven University of Technology, we work closely with industry partners to close the loop on application specific design using generic foundry processes. This is an excellent opportunity to contribute to test standardization and aut"
         },
         {
@@ -434,6 +602,66 @@
             "description": "As a Logistics Coordinator, you will work in the logistics department, where you and your colleagues will ensure that orders are processed correctly and are ready for shipment on time. You will lead a team of approximately 10 colleagues and also actively participate in day-to-day operations. You will monitor progress on the work floor, serve as the first point of contact for colleagues, and ens"
         },
         {
+            "title": "PhD In Multi-Physics Modelling of Atrial Fibrillation",
+            "company": "Eindhoven University of Technology",
+            "location": "Eindhoven",
+            "province": "Province of Noord-Brabant",
+            "region": "Brainport Eindhoven region",
+            "date": "2026-12-05",
+            "language": "en",
+            "featured": false,
+            "url": "https://www.careerjet.nl/jobad/nl4da80e6f982ea935e748159b8093f905",
+            "description": "Atrial fibrillation (AF) is the most prevalent sustained cardiac arrhythmia and a major risk factor for ischaemic stroke. During AF, disorganised electrical activation impairs atrial contraction. This alters the haemodynamics of the atria, producing regions of low velocity and long blood residence time, particularly in the left atrial appendage, where most AF-related thrombi originate. Inversely,"
+        },
+        {
+            "title": "CP Quality Inspector Assistant",
+            "company": "Getinge",
+            "location": "Eindhoven",
+            "province": "Province of Noord-Brabant",
+            "region": "Brainport Eindhoven region",
+            "date": "2026-12-05",
+            "language": "en",
+            "featured": false,
+            "url": "https://www.indeed.com/viewjob?jk=011e295a55cfe348",
+            "description": "As a CP Quality Inspector Assistant, you play a key role in ensuring the quality, safety, and reliability of cardiopulmonary products within our European Distribution Center in Eindhoven. You are responsible for inspecting, testing, reworking, relabeling, and monitoring products to ensure they meet the high standards required within the medical device industry. Working closely with Supply Chai"
+        },
+        {
+            "title": "Department of Biomedical Engineering",
+            "company": "Eindhoven University of Technology",
+            "location": "Eindhoven",
+            "province": "Province of Noord-Brabant",
+            "region": "Brainport Eindhoven region",
+            "date": "2026-12-05",
+            "language": "en",
+            "featured": false,
+            "url": "https://www.careerjet.nl/jobad/nl6956330c52c8d25f630ce251180e9a56",
+            "description": "Are you passionate about microscopy and its potential to transform healthcare? We invite applications for a fully funded PhD position on super-resolution microscopy of clinical biopsies for precision medicine within the Nanoscopy for Nanomedicine group in the Biomedical Engineering Department at Eindhoven University of Technology. This PhD project is embedded in BRIGHT, a EU-funded consortium, tha"
+        },
+        {
+            "title": "Department of Biomedical Engineering",
+            "company": "Brainport",
+            "location": "Eindhoven",
+            "province": "Province of Noord-Brabant",
+            "region": "Brainport Eindhoven region",
+            "date": "2026-12-05",
+            "language": "en",
+            "featured": false,
+            "url": "https://www.indeed.com/viewjob?jk=a907cbce8198e624",
+            "description": "Are you passionate about multidisciplinary research at the intersection of chemical biology and microscopy? We invite applications for a fully funded PhD position combining molecular probe development, biochemical workflows and super-resolution microscopy. The goal is to develop new analytical biosensing assays to study biomedically relevant nanoparticles. Information Nanoparticles are beco"
+        },
+        {
+            "title": "PhD in Hybrid Observers for Neuromorphic and High-Performance State Estimation",
+            "company": "Eindhoven University of Technology",
+            "location": "Eindhoven",
+            "province": "Province of Noord-Brabant",
+            "region": "Brainport Eindhoven region",
+            "date": "2026-12-05",
+            "language": "en",
+            "featured": false,
+            "url": "https://www.adzuna.nl/details/5992587818",
+            "description": "Are you fascinated by state observers that combine continuous-time dynamics with discrete jumps? As a PhD candidate, you will design such hybrid observers for continuous-time systems with rigorous guarantees, using switching to improve performance and spikes to enable neuromorphic sensing and communication., To monitor or control a dynamical system, we need to know its internal state. When the sta"
+        },
+        {
             "title": "Vacature Technical Support Technician",
             "company": "De Heer M. De Roode",
             "location": "Veldhoven",
@@ -502,7 +730,7 @@
             "date": "2026-12-04",
             "language": "en",
             "featured": false,
-            "url": "https://www.careerjet.nl/jobad/nl702bcc640764116b9f17c9fce848fe7e",
+            "url": "https://www.careerjet.nl/jobad/nlf5520c23f56e971d7d0c48248a3b19dd",
             "description": "We are looking for an experienced Data Engineer with a strong focus on data governance. The role combines hands-on data engineering (around 60%) with data governance (around 40%). You will own enterprise data sources end to end, from ingestion and transformation through to production deployment, monitoring and documentation. This role suits someone who is governance-minded, works independently"
         },
         {
@@ -550,7 +778,7 @@
             "date": "2026-12-04",
             "language": "en",
             "featured": false,
-            "url": "https://www.werk.nl/nl/vacatures/72626556",
+            "url": "https://www.jobbird.com/nl/vacature/25771557-logistics-employee-quality-controller",
             "description": "Are you looking for a logistics job with more responsibility than just picking orders? As a Logistics Quality Controller, you check incoming fruit and vegetables before they are sent to supermarkets across the Netherlands. You inspect products for quality, freshness and shelf life. If something is not right, you report it immediately and make sure extra checks are carried out when needed."
         },
         {
@@ -1754,18 +1982,6 @@
             "description": "* You analyze processes and translate improvement opportunities into practical, actionable solutions. * You work in a project-based environment and present business cases based on your analyses and insights. * You contribute to IT solutions by translating operational requirements into system functionalities and process improvements. * Supporting and improving data integrations and w"
         },
         {
-            "title": "System Function Design Engineer",
-            "company": "YER",
-            "location": "Eindhoven",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-12-03",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.werk.nl/nl/vacatures/72626456",
-            "description": "We are seeking a talented System Function Design Engineer to join our multidisciplinary team and contribute to our ongoing success. In this role, you will take ownership of advanced control strategies, shaping the future of heavy-duty powertrain systems while collaborating with specialists across the entire development lifecycle."
-        },
-        {
             "title": "Medior Electrical Mechanical Engineer (14905)",
             "company": "Trinamics",
             "location": "Eindhoven",
@@ -2590,7 +2806,7 @@
             "date": "2026-12-01",
             "language": "en",
             "featured": false,
-            "url": "https://www.werk.nl/nl/vacatures/72607255",
+            "url": "https://www.adzuna.nl/details/5984170163",
             "description": "Can you bring structure to a busy manufacturing site and help a logistics team get back on track? Our client is looking for an experienced Interim Logistics Manager to stabilise material flows at its Geldrop factory following a recent SAP rollout. Your immediate priorities are to improve stock accuracy, make parts easier to locate and ensure that materials reach six to seven production lines on ti"
         },
         {
@@ -2986,7 +3202,7 @@
             "date": "2026-11-30",
             "language": "en",
             "featured": false,
-            "url": "https://www.jobbird.com/nl/vacature/26023934-quality-controller",
+            "url": "https://www.werk.nl/nl/vacatures/72638746",
             "description": "Are you passionate about quality and precision? Do you enjoy analyzing products, identifying deviations, and ensuring that only the highest-quality materials reach customers? Then this opportunity as a Quality Control Specialist could be the perfect fit for you. In this role, you will play a vital part in maintaining quality standards across the entire production process. By conducting thoroug"
         },
         {
@@ -4178,18 +4394,6 @@
             "description": "Eindhoven Various Vocational 450 - 500 Junior (1 - 3 years of work experience) Enjoy practical work with tools and materials? Become a Disassembly & Recycling Operator and help recover reusable components from high-tech equipment and packaging. Earn €17.83 gross per hour including 18% shift allowance. Maintec arranges your private room and transport to work. What are you going to do? As"
         },
         {
-            "title": "SMD Machine Operator",
-            "company": "APS Personeelservices",
-            "location": "Nuenen",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-11-27",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.werk.nl/nl/vacatures/72469917",
-            "description": "SMD Machine Operator - Full Time - MBO, Vmbo - SON EN BREUGEL - 3.182 - 3.182 Functieomschrijving SMD Machine Operator Work with advanced electronics and modern production equipment while earning a 21.6% shift allowance! As a SMD Machine Operator, you'll operate automated production machines and contribute to the manufacturing of high-quality electronic products. You'll work in a 3-shift schedu"
-        },
-        {
             "title": "Technology Platform Manager Dassiet",
             "company": "Össur Group",
             "location": "Eindhoven",
@@ -5062,7 +5266,7 @@
             "date": "2026-11-25",
             "language": "en",
             "featured": false,
-            "url": "https://www.adzuna.nl/details/5979215011",
+            "url": "https://www.werk.nl/nl/vacatures/72635931",
             "description": "Reluctance actuators exhibit inherently nonlinear behaviour due to physical effects such as fringing fields and flux leakage. While several models exist to describe these phenomena, capturing frequency-dependent effects, including eddy current and core losses, remains a key challenge in improving actuator performance. Our team is developing an advanced modelling framework to better predict actuato"
         },
         {
@@ -5388,18 +5592,6 @@
             "featured": false,
             "url": "https://vacant.nl/vacature/details/53343866/cleanroom-operator/bergeijk.html",
             "description": "Are you looking for a new job opportunitie in the Cleanroom? Look no further and apply for this job as Cleanroom Operator in Bergeijk! You will earn a salary up to €3.500,- gross per month excluded shift allowances! Over de vacature: As a Cleanroom Operator, you will be responsible for cleaning, inspecting and preparing metal components in a controlled environment. Your tasks will includ"
-        },
-        {
-            "title": "Electrical Design Engineer (Building Services)",
-            "company": "Research-Square",
-            "location": "Eindhoven",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-11-25",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.adzuna.nl/details/5977369309",
-            "description": "Are you an experienced Electrical Design Engineer looking for the opportunity to work on international engineering projects while continuing to live and work in South Africa? Research-Square is looking to connect with skilled Electrical Design Engineers with experience in electrical building services, including power distribution, lighting and electrical installations, for potential projects w"
         },
         {
             "title": "Calibration/Service Technician",
@@ -7478,18 +7670,6 @@
             "description": ""
         },
         {
-            "title": "System performance engineer",
-            "company": "ASML",
-            "location": "Veldhoven",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-11-20",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.adzuna.nl/details/5971910006",
-            "description": "Improving the business: Be involved in working on improvements. Identify waste in our processes and contribute/take the lead in initiating improvement projects that leads to cycle time reduction by using 4C, A3 and just do it as problem solving methods. As a system performance engineer you'll focus on: * Quality: perform calibration, adjustment, performance and system qualification tests o"
-        },
-        {
             "title": "Assembly Worker of Industrial Packaging (Wood)",
             "company": "Maintec B.V.",
             "location": "Eindhoven",
@@ -7644,18 +7824,6 @@
             "featured": false,
             "url": "https://www.indeed.com/viewjob?jk=c7efce879e60fd86",
             "description": "As a Production worker, you will be responsible for processing, testing, and preparing laptops and other IT hardware. Your daily tasks include: * Securely wiping laptops and IT equipment according to established procedures * Performing hardware diagnostics and identifying technical issues * Testing and inspecting systems to ensure they meet quality standards * Carrying out ligh"
-        },
-        {
-            "title": "Cleanroom employee - for netherland residents only",
-            "company": "Jobbydoo",
-            "location": "Eindhoven",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-11-19",
-            "language": "en",
-            "featured": false,
-            "url": "https://vacant.nl/vacature/details/53371024/cleanroom-employee-for-netherland-residents-only/eindhoven.html",
-            "description": "Are you experienced in a cleanroom environment and do you understand the importance of accuracy, quality, and discipline? Then this could be the next challenge you are looking for! What are you going to do? As a Cleanroom Operator, you will work in a modern ISO Grade 2 cleanroom where high-value, mainly metal components are cleaned, inspected, and packaged. Your responsibilities include: - Cleanin"
         },
         {
             "title": "BIM Modeller - Mechanical (HVAC & Building Services)",
@@ -8222,42 +8390,6 @@
             "description": ""
         },
         {
-            "title": "Cleanroom Technician (14396)",
-            "company": "Engineering & Operations",
-            "location": "Eindhoven",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-11-18",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.werk.nl/nl/vacatures/72560141",
-            "description": ""
-        },
-        {
-            "title": "Metal Filler/Sander",
-            "company": "EU Force",
-            "location": "Valkenswaard",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-11-18",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.werk.nl/nl/vacatures/72338261",
-            "description": "IntroductieAre you meticulous and have an affinity for metalworking? For a specialist in high-quality wet painting and powder coating in Valkenswaard, we are looking for a metal sander/pre-processor. Precision work on steel and aluminum products, including for the medical sector, with plenty of opportunities for advancement. Waar je komt te werken:You will be working with a specialist in high-q"
-        },
-        {
-            "title": "Senior Quality Engineer",
-            "company": "Van Bakel Uitzendbureau",
-            "location": "Hapert",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-11-18",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.werk.nl/nl/vacatures/72338404",
-            "description": "Are you an experienced Quality Engineer with a strong technical background? Do you enjoy working on product quality, process improvement and solving quality issues at the source? For an innovative technical production environment in Hapert, we are looking for a Senior Quality Engineer who can take responsibility for quality and work closely with different departments. What will you do? As"
-        },
-        {
             "title": "Software Engineer",
             "company": "Raith",
             "location": "Best",
@@ -8462,18 +8594,6 @@
             "description": ""
         },
         {
-            "title": "Production Worker Pallets Son (publications-61740-A)",
-            "company": "Timing",
-            "location": "Son en Breugel",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-11-17",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.werk.nl/nl/vacatures/72324400",
-            "description": ""
-        },
-        {
             "title": "Technical Administrative Operator (5-shift)",
             "company": "Randstad",
             "location": "Veldhoven",
@@ -8542,7 +8662,7 @@
             "date": "2026-11-17",
             "language": "en",
             "featured": false,
-            "url": "https://www.adzuna.nl/details/5991378732",
+            "url": "https://www.jobbird.com/nl/vacature/26441696-business-administration-information-management-internship-project-management-support",
             "description": "This internship is an administrative internship, where you will support the team with their daily tasks and projects. During the internship, you will obtain immigration knowledge and potentially social security and international tax knowledge. During the internship, you will mostly prepare the documents and letters which the ASML employee needs, to obtain a work permit or entry visa. The Globa"
         },
         {
@@ -8664,18 +8784,6 @@
             "featured": false,
             "url": "https://www.uitzendbureau.nl/vacature/26323753-logistic-work",
             "description": "Are you a hands-on person looking for a varied job in logistics? You will be joining a pleasant working environment where your efforts are appreciated and you will work alongside friendly colleagues.With fixed day shifts, you will always have your evenings and weekends free. Would you like to work for a company where job satisfaction and teamwork are at the heart of everything they do? Apply today"
-        },
-        {
-            "title": "Production employee IT",
-            "company": "Luba Uitzend Buro B.V.",
-            "location": "Eindhoven",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-11-16",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.luba.nl/vacature/techniek/production-employee-it-in-son",
-            "description": "As an production employee IT, you will work with used IT equipment. You will inspect, test, dismantle and prepare equipment for reuse. Your responsibilities include inspecting and testing laptops, desktops and servers, identifying and checking hardware components such as CPUs and memory, refurbishing and assessing IT equipment, performing quality checks, securely wiping data from devices, identify"
         },
         {
             "title": "Embedded Software Engineer - Production Engineering",
@@ -9446,18 +9554,6 @@
             "description": "Are you ready to take structural ownership of complex manufacturing modules and drive zero-repeat solutions in a high-tech production environment? Join Randstad Professional as a Production Engineer and directly shape the manufacturability of next-generation products. In this key engineering role, you bridge the gap between design and factory execution. You focus deeply on one specific module,"
         },
         {
-            "title": "Machine Operator Galvanizing",
-            "company": "Riecra",
-            "location": "Veldhoven",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-11-13",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.werk.nl/nl/vacatures/72294876",
-            "description": ""
-        },
-        {
             "title": "AN Ambitious PHD Candidate",
             "company": "Universiteit van Amsterdam",
             "location": "Eindhoven",
@@ -9588,18 +9684,6 @@
             "featured": false,
             "url": "https://www.werk.nl/nl/vacatures/72601232",
             "description": "Are you accurate, hands-on, and do you enjoy working with technical drawings? For a modern and growing high-tech company in Eindhoven, we are looking for a Foam Assembly Employee who takes pride in delivering high-quality work. As a Foam Assembly Employee, you will be responsible for independently assembling foam parts within the Foam department. You play a key role in ensuring the quality and"
-        },
-        {
-            "title": "Sandblaster",
-            "company": "Riecra",
-            "location": "Veldhoven",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-11-13",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.werk.nl/nl/vacatures/72293327",
-            "description": "As a Sandblaster, you will be responsible for preparing metal products for further processing, such as painting or powder coating. You will work with different types of metal products and ensure they are properly blasted and meet the required quality standards. You will work closely with your colleagues to achieve the best results while maintaining a safe and tidy working environment."
         },
         {
             "title": "Electronics Assembly Worker",
@@ -11026,7 +11110,7 @@
             "date": "2026-11-09",
             "language": "en",
             "featured": false,
-            "url": "https://euraxess.ec.europa.eu/jobs/485626",
+            "url": "https://www.adzuna.nl/details/5992590205",
             "description": "The successful candidate will have the opportunity to explore topics in information theory, sensing and related areas. The specific topic of research will be determined in consultation with the PI (Dr. Hamdi Joudeh), with whom the successful candidate will work closely. The successful candidate is expected to participate in research and teaching activities of the PI's research group., A meaningful"
         },
         {
@@ -11426,30 +11510,6 @@
             "description": "As an FPGA Engineer, you will work on the development of complex electronic systems within the high-tech industry. You will be involved in designing, implementing, and validating FPGA solutions used in industries such as semiconductors, medical technology, and advanced machinery. You will contribute to innovative products and systems where reliability, timing accuracy, high-speed data processin"
         },
         {
-            "title": "Line Operator - Chicken Factory",
-            "company": "EU Force",
-            "location": "Ommel",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-11-08",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.werk.nl/nl/vacatures/72336137",
-            "description": "IntroductieDo you want to work as an operator in a modern food factory with a good salary and opportunities for advancement? In this role, you will be responsible for the production process and ensure quality, continuity, and a well-functioning production line. Waar je komt te werken:You will be working for a large and stable producer in the food industry, with hundreds of employees. In this fa"
-        },
-        {
-            "title": "Machine Operator - Chicken Factory",
-            "company": "EU Force",
-            "location": "Ommel",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-11-08",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.werk.nl/nl/vacatures/72336159",
-            "description": "IntroductieYou enjoy working with a clear rhythm and know what is expected of you. In this role, you are independently responsible for your machines in a large, stable production environment. Work where you make an immediate impact - every single day. Waar je komt te werken:You will be working for one of the largest food processing companies in the Netherlands, located in the Ommel region. With"
-        },
-        {
             "title": "Internship F&B Management",
             "company": "Valk Exclusief",
             "location": "Eindhoven",
@@ -11616,18 +11676,6 @@
             "featured": false,
             "url": "https://www.randstad.nl/vacatures/758738/operator-3d-printing-5-shift-system-dmls",
             "description": "Are you an experienced Operator looking for a job where you can make a difference in healthcare? You can at Philips Healthcare in Best, where you will help build the latest medical equipment. You will operate and monitor the processes of impressive 3D printers. Working 33 hours a week in a fixed 5-shift schedule, you will earn excellent shift allowances and enjoy plenty of free time. In additi"
-        },
-        {
-            "title": "PhD in Fair Distributed Optimization and Control of Large-Scale Networked Systems",
-            "company": "Eindhoven University of Technology",
-            "location": "Eindhoven",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-11-07",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.adzuna.nl/details/5955892325",
-            "description": "Eindhoven, Noord-Brabant 4051 per month Voltijd NIEUWTHUISWERK Introduction Can thousands of autonomous agents, each with only local information, reach decisions that are optimal, stable and provably fair? In this PhD you will build the distributed optimization and control theory that answers this question. You will design scalable multi-agent algorithms with fairness built in, han"
         },
         {
             "title": "Field Service Supervisor Benelux",
@@ -11810,18 +11858,6 @@
             "description": "As a Technician at Avular, making our beautiful products is what you do. You will be responsible for assembling our Vertex, Origin, and many more products with the right quality and within the agreed timeline. It is a hands-on job where you will be part of and work together with the operations team, under the supervision of our Operations Lead. YOUR MISSION * Assembly of our mechatronic"
         },
         {
-            "title": "Software Lead Engineer",
-            "company": "NTS",
-            "location": "Eindhoven",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-11-06",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.nts-group.com/en/vacancy/en-software-lead-engineer-nts-eindhoven-202611/",
-            "description": "As Software Lead Engineer/ Technical Lead at NTS Eindhoven, you set the technical direction for our software projects and coordinate the technical work of the engineers assigned to them. Working in collaborative teams of fewer than ten colleagues, you translate project objectives and complex requirements into software architecture, design decisions and executable technical plans. This is a tec"
-        },
-        {
             "title": "Mechanical Engineer Flow & Thermal",
             "company": "Sioux",
             "location": "Eindhoven",
@@ -11856,18 +11892,6 @@
             "featured": false,
             "url": "https://vacant.nl/vacature/details/51509324/field-operations-associate-robotics-kitchen-mfx/eindhoven.html",
             "description": "Our robots serve fresh food across every format - from full autonomous kitchens producing complete meals, to compact blend bars turning out fresh smoothies, soups and shakes in under two minutes from a single square meter. Staff-free, around the clock, wherever people need it. Our foundation rests in the extensive developments of groundbreaking robotics driven by artificial intelligence, previ"
-        },
-        {
-            "title": "Statistical method | Internship: Bayesian methods for system-level qualification",
-            "company": "ASML",
-            "location": "Veldhoven",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-11-06",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.werk.nl/nl/vacatures/72177544",
-            "description": "Within ASML, you will join a team focused on solving complex business challenges through data-driven insights and quantitative analysis. The team supports decision-making by transforming data into actionable recommendations that improve processes and performance. During this internship, you will contribute to the development and evaluation of advanced statistical and mathematical models that help"
         },
         {
             "title": "Azure Cloud Engineer (m/w/d)",
@@ -11978,18 +12002,6 @@
             "description": "Embedded & data-driven internship for a Bachelor / Master student with C/C++ & Python experience and a curiosity for intelligent data analysis + Locatie Eindhoven (NL) + Afdeling PACCAR Electronics + Fulltime + Opleidingsniveau Bachelor + Contracttype Internship contract Functiebeschrijving As an Embedded Data Logging & Analytics Inte"
         },
         {
-            "title": "MIG/MAG Welder (English translation) in Helmond",
-            "company": "CM werkt",
-            "location": "Helmond",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-11-06",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.werk.nl/nl/vacatures/72342433",
-            "description": "Do you have expierence with MIG/MAG welding, do you enjoy working with precision, and would you like to work with small metal parts and modern welding technology every day? Hoe ziet jouw werkdag eruit? You start your day by checking the schedule and work sheets, so that you know exactly which small components you will be assembling and welding today. With your Level 1 experience in MIG/MAG we"
-        },
-        {
             "title": "MIG/MAG Welder and Fabricator in Helmond",
             "company": "CM werkt",
             "location": "Helmond",
@@ -12002,18 +12014,6 @@
             "description": "Do you enjoy working with steel, can you read technical drawings, and do you enjoy assembling individual parts into a complete structure? Hoe ziet jouw werkdag eruit? At your new employer, you'll be working on impressive steel structures every day. From large components for industrial buildings to bespoke structures: no two days are the same! You'll start your day by looking at a technica"
         },
         {
-            "title": "Mechanical engineering- Research department",
-            "company": "ASML",
-            "location": "Eindhoven",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-11-06",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.adzuna.nl/details/5955622255",
-            "description": "ASML is relentlessly driving the semiconductor industry's ongoing quest for producing faster, smarter and more energy-efficient chips. We are a young, dynamic, international and highly skilled workforce creating, with strong support of our suppliers, the lithographic tools the industry needs to achieve its goals. Are you passionate about enabling breakthrough research through the development of"
-        },
-        {
             "title": "Senior Electrical Engineer - Power and Ground",
             "company": "Randstad",
             "location": "Eindhoven",
@@ -12024,54 +12024,6 @@
             "featured": false,
             "url": "https://www.careerjet.nl/jobad/nl9caeb405bf17d3cdf8a55ba4c967fe18",
             "description": "Within the Vehicle Electrics & Electronics (VEE) Systems team at DAF Trucks, engineering support is needed to enable and continue building deep subject matter expertise in Power and Ground topics. As a Senior Electrical Engineer -Power and Ground, you will focus on critical low-voltage vehicle systems, including low-voltage battery technology, battery sensor systems, DC|DC converters, and low-volt"
-        },
-        {
-            "title": "Manufacturing Engineer",
-            "company": "Vencomatic Group",
-            "location": "Eersel",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-11-06",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.indeed.com/viewjob?jk=88392ef1d6d22108",
-            "description": "As a Manufacturing Engineer, you will analyse and optimise our production processes for mechanical products and systems manufactured by Vencomatic, Agro Supply and Van Gent. Safety, quality and efficiency are central to this role. Using a systematic yet practical approach, you will ensure that processes become smarter, more stable and easier to manage. You will be fully engaged in improving and st"
-        },
-        {
-            "title": "Senior Mendix Developer",
-            "company": "Brainbox Consulting BV",
-            "location": "Veldhoven",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-11-06",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.indeed.com/viewjob?jk=f587cd230ab75691",
-            "description": "We are looking for an experienced Senior Mendix Developer to contribute to the PMP project within client.The developer will work in a technically complex and international environment, collaborating closely with cross-functional and cross-location teams., * Design, develop, test and maintain scalable and high-quality Mendix applications. * Translate functional and business requirements into r"
-        },
-        {
-            "title": "Team Lead Failure Analysis - High-Tech Electronics",
-            "company": "Orion Engineering",
-            "location": "Eindhoven",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-11-06",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.indeed.com/viewjob?jk=229a20b59d1a9199",
-            "description": "* Lead, coach and develop a team of Failure Analysis Engineers * Make sure customer requests are resolved on time and well, including root cause analysis, repairs and upgrades * Set team objectives and track KPIs in line with company targets * Handle escalations of complex technical issues * Improve customer service processes together with process engineers * Build long-te"
-        },
-        {
-            "title": "Process Engineer Photonics",
-            "company": "Anteryon",
-            "location": "Eindhoven",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-11-06",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.adzuna.nl/details/5958348647",
-            "description": "As a Process Engineer Photonics, you will develop, optimize, and maintain manufacturing processes for photonic devices and components. You will work with R&D, procurement, quality, and production teams to ensure reliable, scalable, and high-yield processes. The role combines hands-on cleanroom work with analytical problem-solving to drive process improvements. Tasks & Responsibilities * D"
         },
         {
             "title": "Production Employee parttime",
@@ -12098,54 +12050,6 @@
             "description": "* The opportunity to work within a collaborative and friendly team where enjoying your work is just as important as achieving results; * A dynamic and international work environment where no two days are the same; * Collaboration with various HR teams, including Recruitment, Learning & Development, HRIS, and Payroll. How you'll make an impact As an intern within our HR Admin tea"
         },
         {
-            "title": "Trainee WET Paint Sprayer",
-            "company": "The Works",
-            "location": "Helmond",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-11-06",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.adzuna.nl/details/5966480185",
-            "description": ""
-        },
-        {
-            "title": "Lidl Weert - Cooling",
-            "company": "AB Werkt",
-            "location": "Weert",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-11-06",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.indeed.com/viewjob?jk=cbd8c812e2ffcb55",
-            "description": "As a Refrigerated Order Picker, you are the linchpin in our distribution center. You ensure that the right products, from fresh vegetables to dairy, find their way to the customer on time and in perfect condition. Your dedication guarantees full shelves and satisfied customers. * You accurately pick orders in the refrigerated area, ensuring our stores are always stocked with fresh products. O"
-        },
-        {
-            "title": "Laboratory Technician",
-            "company": "TMC",
-            "location": "Eindhoven",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-11-06",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.indeed.com/viewjob?jk=fb6ff92e5b81ed28",
-            "description": "In this role, you support researchers in developing, executing, and improving experiments and measurement methods in the field of UV inks, materials, and printing processes. You play an important role in building knowledge that is used to further optimize new formulations, materials, and processes. What will you do? * Develop, execute, and optimize measurement methods for the characteriz"
-        },
-        {
-            "title": "Mechatronics Engineer",
-            "company": "AGMAH",
-            "location": "Eindhoven",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-11-06",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.indeed.com/viewjob?jk=9abaa9e080cc1d43",
-            "description": ""
-        },
-        {
             "title": "Automotive Software Engineer",
             "company": "RBC Projects BV",
             "location": "Eindhoven",
@@ -12156,18 +12060,6 @@
             "featured": false,
             "url": "https://www.werk.nl/nl/vacatures/72240096",
             "description": "We are looking for an Embedded Software Engineer to strengthen our Software Development Team in Eindhoven, currently consisting of approximately 50 engineers. In this role, you will contribute to the development, integration, and maintenance of automotive embedded software for vehicle and engine control systems. You will work in a multidisciplinary Agile environment alongside software developers,"
-        },
-        {
-            "title": "High-Tech Assembly Technician",
-            "company": "Brightech Detacheringen",
-            "location": "Eindhoven",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-11-06",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.indeed.com/viewjob?jk=d3f9e49520582d78",
-            "description": "As a Module Assembly Technician, you will be responsible for assembling electrical and mechanical modules in accordance with strict work instructions and quality standards. You will work with technical drawings, wiring lists, and electrical schematics to assemble and inspect complete products. In addition, you will support your colleagues, contribute ideas for improvements, and actively help maint"
         },
         {
             "title": "Repair technician dayshift - veldhoven",
@@ -12204,30 +12096,6 @@
             "featured": false,
             "url": "https://www.werk.nl/nl/vacatures/72116826",
             "description": "You translate construction plans into smart electrical engineering designs. Today, you're working on a lighting plan for a distribution hall; tomorrow, you're adjusting an installation design. You think ahead, work precisely, and ensure the technology is accurate down to the last detail. This is what you'll do Whenever new tasks come up, you're immediately involved. Your electrical designs enab"
-        },
-        {
-            "title": "Production Worker (751381)",
-            "company": "Tempo-Team",
-            "location": "Beek en Donk",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-11-05",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.werk.nl/nl/vacatures/72515697",
-            "description": "As a production worker, you start your day with coffee or tea before getting down to business. Time to assemble various parts; you primarily carry out precise assembly work. Once you master this, you will take on additional tasks, such as gluing sheets together and preparing components. Thanks to your work, the machine operators can upholster the products, making you a vital link in the chain! And"
-        },
-        {
-            "title": "Quality Controller - Chicken Factory",
-            "company": "EU Force",
-            "location": "Ommel",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-11-05",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.werk.nl/nl/vacatures/72339092",
-            "description": "IntroductieDo you want to work in quality control within a modern food factory? In this role, you will be responsible for ensuring product quality and food safety. Ideal for someone who works meticulously and enjoys taking responsibility. Waar je komt te werken:You will be working at a large and stable producer in the food industry, with hundreds of employees. In this factory, no chickens are s"
         },
         {
             "title": "mechanical designer",
@@ -12286,7 +12154,7 @@
             "date": "2026-11-05",
             "language": "en",
             "featured": false,
-            "url": "https://www.careerjet.nl/jobad/nl85fe676c6560eedf8a154e65f31728b7",
+            "url": "https://www.adzuna.nl/details/5992588165",
             "description": "The Business Performance Improvement (BPI) team supports transformation programs across ASML by helping stakeholders communicate effectively and engage global audiences. As part of this team, you will contribute to communication initiatives that support organizational change and collaboration. This internship offers a unique opportunity to gain hands-on experience in project coordination, communic"
         },
         {
@@ -12456,18 +12324,6 @@
             "featured": false,
             "url": "https://www.werk.nl/nl/vacatures/72220801",
             "description": "The Dataset Engineer is responsible for creating, verifying, and releasing datasets within the DSM Team. The DSM Team has a key role in ensuring that our stakeholders have access to reliable datasets. By creating and maintaining these datasets, the team supports development, testing, production, and service divisions across the organization. The Dataset Engineer assembles datasets based on cal"
-        },
-        {
-            "title": "AI & Process Automation Intern",
-            "company": "DAF Trucks",
-            "location": "Eindhoven",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-11-05",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.careerjet.nl/jobad/nld84373e561e46c4827fe1d21c34be635",
-            "description": "As an AI & Process Automation Intern, you will help the DAF Credit team improve efficiency by automating repetitive and non-value added tasks within processes, developing AI-driven solutions to these challenges and utilizing BI tools for data extraction. + Discuss and evaluate repetitive and non-value added tasks within business processes and implement automation solutions utilizing AI a"
         },
         {
             "title": "TF Refurbishment Engineer",
@@ -12694,7 +12550,7 @@
             "date": "2026-11-04",
             "language": "en",
             "featured": false,
-            "url": "https://www.adzuna.nl/details/5990972712",
+            "url": "https://www.jobbird.com/nl/vacature/26441560-cleanroom-employee",
             "description": "Join a dynamic high-tech logistics environment where your work directly supports advanced technology. As a Cleanroom Employee, you will handle and transport critical materials, ensuring they are prepared accurately and delivered on time. Working in a two-shift schedule, you will be part of a skilled team focused on quality and excellence., We offer an exciting opportunity to grow within a leading"
         },
         {
@@ -12744,18 +12600,6 @@
             "featured": false,
             "url": "https://www.indeed.com/viewjob?jk=95c4a99160553c0c",
             "description": "Are you an organized professional who thrives in a dynamic logistics environment? ASML is looking for an Operational Planner to join the Tool Center in Veldhoven. In this role, you will be the vital link between the factory and suppliers. Ensuring that tools needed for producing the world's most advanced lithography machines are maintained and available. Sounds interesting? Read further!"
-        },
-        {
-            "title": "Robotics Technology Center Engineer",
-            "company": "Rtc",
-            "location": "Eindhoven",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-11-04",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.adzuna.nl/details/5955978890",
-            "description": "Would you like to contribute to transferring TU/e robotics research into the industry? Are you able to translate scientific developments in robotics to compelling demonstrators showcasing the possibilities of the technology in actual industrial use-cases? Information You will develop and maintain high-quality demonstrators (TRL 4-6) of robotic systems that showcase the value of scientific d"
         },
         {
             "title": "PhD in Synthesis of Sustainable PFAS-Free Polymers",
@@ -12854,18 +12698,6 @@
             "description": ""
         },
         {
-            "title": "Electronics & RF Assembly Technician",
-            "company": "Maury Microwave Corporation",
-            "location": "Eindhoven",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-11-04",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.adzuna.nl/details/5954537106",
-            "description": "We are seeking an Electronics & RF Assembly Technician to build RF and microwave measurement instruments, electronic assemblies and test setups. You will work closely with our production and R&D engineers on established products and new prototypes. This varied, hands-on role combines printed circuit board (PCB) soldering, cable preparation, system wiring and mechanical assembly with inspection, te"
-        },
-        {
             "title": "Senior electrical engineer",
             "company": "ThermoFisher Scientific",
             "location": "Eindhoven",
@@ -12912,18 +12744,6 @@
             "featured": false,
             "url": "https://find.jobs/jobs-near-me/assembly-technician-bergeijk-noord-brabant/3092580848-2/",
             "description": "Assembly Technician | €2,800 - €3,500 | Weekend Starts Friday at 1:30 PM Over de vacature: You're ready for an employer who recognises your value. You enjoy working with technology and love creating something you can be proud of. But you're also looking for job security, a good salary and a great working atmosphere where colleagues support one another. Do you recognise yourself"
-        },
-        {
-            "title": "machine operator",
-            "company": "Riecra",
-            "location": "Son en Breugel",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-11-04",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.werk.nl/nl/vacatures/72336188",
-            "description": "As a Machine Operator (woodworking), you will work together with your colleagues on the production of industrial wooden packaging. You will operate various woodworking machines and ensure that products are manufactured accurately and according to technical drawings. You will cut wooden panels and beams to size using, among others, a crosscut saw and a CNC-controlled panel saw. After a quality c"
         },
         {
             "title": "Senior Business & IT Continuity Expert (14777)",
@@ -13174,7 +12994,7 @@
             "date": "2026-11-03",
             "language": "en",
             "featured": false,
-            "url": "https://www.werkeninderegio.nl/vacatures/shot-peening-operator-reusel-29160-1796518807-c1109#contact",
+            "url": "https://www.werkenindekempen.nl/vacatures/shot-peening-operator-reusel-29160-1796518807-c1109",
             "description": "Do you get excited about crafting components with that sleek, high quality finish? As a Shot Peening Operator, you will be responsible for applying the finishing touches to our high-quality stainless steel components and machinery. You will ensure that every part receives a perfectly smooth finish and meets our high quality standards. Your duties will include the following: - Blasting of various s"
         },
         {
@@ -14002,7 +13822,7 @@
             "date": "2026-10-31",
             "language": "en",
             "featured": false,
-            "url": "https://www.werk.nl/nl/vacatures/72471031",
+            "url": "https://www.werk.nl/nl/vacatures/72634491",
             "description": "Do you enjoy working in a production environment and like variety in your work? As a Production Employee at Emmi Desserts, you will work in both the production and packaging departments!, At Emmi Desserts in Weert, various types of pastries and desserts are produced daily for supermarkets in the Netherlands, Belgium and France. You will work in a modern and clean production environment. As a P"
         },
         {
@@ -14386,7 +14206,7 @@
             "date": "2026-10-31",
             "language": "en",
             "featured": false,
-            "url": "https://www.careerjet.nl/jobad/nlc90c3f3a40131d049c4819284159d70e",
+            "url": "https://www.adzuna.nl/details/5992589797",
             "description": "Thermo Fisher Scientific develops technologies and services that help customers make the world healthier, cleaner, and safer. Eindhoven is its primary technology location for Transmission Electron Microscopy (TEM), bringing together R&D, manufacturing, and service expertise. Thermo Fisher Scientific in Eindhoven (https://jobs.thermofisher.com/global/en/netherlands) TEM instruments use electron"
         },
         {
@@ -14458,7 +14278,7 @@
             "date": "2026-10-30",
             "language": "en",
             "featured": false,
-            "url": "https://www.werk.nl/nl/vacatures/72607310",
+            "url": "https://www.werk.nl/nl/vacatures/72633477",
             "description": "As an operator, you are responsible for a smooth production process. You make sure the machines are set correctly and that problems are solved quickly. You work closely with your team and guide colleagues when needed. Your tasks will include: - Setting up and starting production lines - Monitoring the production process and product quality - Solving small machine problems or calling"
         },
         {
@@ -14486,18 +14306,6 @@
             "description": "At AME, part of the Metis Group, we develop and manufacture high-quality electronic products for customers in the energy, climate control and industrial sectors. Based in Brainport Eindhoven, we combine electronics, mechanics, software and industrial engineering to turn complex ideas into reliable products. As an Embedded Software Engineer, you develop software for embedded Linux syste"
         },
         {
-            "title": "Technician (SYCO00678)",
-            "company": "Synergie",
-            "location": "Son en Breugel",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-10-30",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.werk.nl/nl/vacatures/72472690",
-            "description": ""
-        },
-        {
             "title": "Production Worker in Son",
             "company": "",
             "location": "Son en Breugel",
@@ -14508,18 +14316,6 @@
             "featured": false,
             "url": "https://www.werk.nl/nl/vacatures/72258404",
             "description": "As a Production Worker, your tasks will include: - Producing custom-made wooden crates and industrial packaging - Working from technical drawings and work instructions - Processing and assembling wooden components using hand tools and power tools - Building complete packaging constructions for a wide range of products - Performing quality checks during the production process - Maint"
-        },
-        {
-            "title": "Senior Engine and EAS Simulation Engineer (GT Suite) - Eindhoven (14724)",
-            "company": "",
-            "location": "Eindhoven",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-10-30",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.werk.nl/nl/vacatures/72465332",
-            "description": "As an Engine and EAS Simulation Engineer (1D simulation engineer, GT Suite) in Eindhoven, you build, calibrate and validate the engine models that predict performance and tailpipe emissions of heavy-duty diesel engines long before a prototype runs on a test bed. You will work for an international automotive client that develops complete engine families for future emission legislation at its own"
         },
         {
             "title": "Wood Operator Assembly",
@@ -14842,7 +14638,7 @@
             "date": "2026-10-28",
             "language": "en",
             "featured": false,
-            "url": "https://vacancy.sioux.eu/vacancies/vacancy_data_technologies_software_architect_346675_31.html",
+            "url": "https://vacancy.sioux.eu/vacancies/vacancy_software_architect_357277_31.html",
             "description": "As a Data Technologies Software Architect, you develop state-of-the-art data technologies software for challenging high-tech projects. In this role, you support our clients with user-friendly, high-quality, and cost-efficient data technologies software solutions. These solutions are aimed at the analytical, semiconductor, and medical industries, within the Brainport region and beyond. Your exp"
         },
         {
@@ -14902,7 +14698,7 @@
             "date": "2026-10-28",
             "language": "en",
             "featured": false,
-            "url": "https://www.werk.nl/nl/vacatures/72224913",
+            "url": "https://www.werk.nl/nl/vacatures/72633262",
             "description": "For our client in Eindhoven, we are looking for a Technical Operator - Advanced Packaging. In this role, you will work in a clean room environment where advanced technical products are assembled using highly precise and delicate components. This is a fine-mechanical and electronic assembly position where accuracy is essential. You will work with very small components and follow detailed ass"
         },
         {
@@ -15106,7 +14902,7 @@
             "date": "2026-10-28",
             "language": "en",
             "featured": false,
-            "url": "https://vacant.nl/vacature/details/51378821/software-engineer-ccjava/eindhoven.html",
+            "url": "https://vacancy.sioux.eu/vacancies/vacancy_software_engineer_c_c_java_357281_31.html",
             "description": "As a Software Engineer C#/C++/JAVA you, develop state-of-the-art application software for challenging high-tech projects. In this role, you support our customers with user-friendly, high-quality, and cost-efficient application software in the semiconductor, analytical, and medical equipment industry, within the Brainport region and beyond. Your software expertise plays a vital role in bringing"
         },
         {
@@ -15550,7 +15346,7 @@
             "date": "2026-10-28",
             "language": "en",
             "featured": false,
-            "url": "https://vacant.nl/vacature/details/51491866/software-designer-cc-python/eindhoven.html",
+            "url": "https://vacancy.sioux.eu/vacancies/vacancy_software_designer_c_c_java_357268_31.html",
             "description": "As a Software Designer C++/C#/ Python, you design and define the software that controls how complex machines or high-tech systems behave and operate. In this role, you support our customers in creating and integrating system control software for high-tech equipment in the advanced technology sectors, within the Brainport region and beyond. Your software expertise plays a vital role in bringing"
         },
         {
@@ -17198,18 +16994,6 @@
             "description": "€3,100 - €3,900 per month Voltijd SLUIT BINNENKORT Are you a skilled technician with a sharp eye for detail and a passion for precision engineering? Do you thrive in high-tech environments and dream of working on cutting-edge machinery that powers the future of technology? We're offering a unique opportunity to become part of a groundbreaking project at a brand-new production"
         },
         {
-            "title": "Cleanroom Technician 2-shift ASML (14680)",
-            "company": "Engineering & Operations",
-            "location": "Veldhoven",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-10-17",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.werk.nl/nl/vacatures/72466803",
-            "description": ""
-        },
-        {
             "title": "Operations Manager",
             "company": "COREcruitment",
             "location": "Eindhoven",
@@ -17474,18 +17258,6 @@
             "description": "* Hapert, Noord-Brabant * Vast * Voltijds * 9 uren geleden Wij bieden * Collective benefits * Shift allowance * Fun company outings Jij bent * A go-getter * Passionate * Driven Waarom VDL? * International family company * Nice colleagues * Open and informal working atmosphere Maintenance Technician (5-Shift System) Are"
         },
         {
-            "title": "Assistant Professor In Physics of Functional Materials and Interfaces",
-            "company": "Eindhoven University of Technology",
-            "location": "Eindhoven",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-10-16",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.indeed.com/viewjob?jk=5e1855ae77355b00",
-            "description": "Are you interested in understanding how interfaces, confinement, external driving forces, and controlled environments determine the behavior of functional materials? Do you want to build a physics-based understanding of materials under realistic operating conditions and connect this understanding to technologically relevant applications? Are you looking to establish an independent academic researc"
-        },
-        {
             "title": "Logistics Operations Manager",
             "company": "Anheuser-Busch InBev",
             "location": "Valkenswaard",
@@ -17496,18 +17268,6 @@
             "featured": false,
             "url": "https://wd1.myworkdaysite.com/recruiting/abinbev/EUR/job/Netherlands-Dommelen/Logistics-Operations-Manager_30104939",
             "description": "Do you enjoy keeping logistics operations running smoothly, solving challenges, and finding smarter ways of working? Are you comfortable working with external partners, analysing performance, and turning data into real improvements? At AB InBev, we're looking for a Logistics Operations Manager - Transport & Warehousing to drive the performance of our transport and warehouse operations across d"
-        },
-        {
-            "title": "Assistant Professor In Physics of Functional Materials and Interfaces",
-            "company": "Eindhoven University of Technology",
-            "location": "Eindhoven",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-10-16",
-            "language": "en",
-            "featured": false,
-            "url": "https://euraxess.ec.europa.eu/jobs/473613",
-            "description": "Eindhoven, Noord-Brabant 6682 per month Voltijd NIEUWTHUISWERK Introduction Are you interested in understanding how interfaces, confinement, external driving forces, and controlled environments determine the behavior of functional materials? Do you want to build a physics-based understanding of materials under realistic operating conditions and connect this understanding to technol"
         },
         {
             "title": "Lean Six Sigma Engineer",
@@ -18792,18 +18552,6 @@
             "featured": false,
             "url": "https://www.werk.nl/nl/vacatures/72385307",
             "description": ""
-        },
-        {
-            "title": "Team Leader Waferstage",
-            "company": "ASML",
-            "location": "Veldhoven",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-10-11",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.adzuna.nl/details/5954206207",
-            "description": "As a team leader Waferstage (WS), you will be responsible for managing the WS team of approximately 12 team members in the EUV factory (EF). The EUV Factory is responsible for the production and installation of EUV wafer scanners and sources. The department EF manufacturing Module Build is responsible for the build and qualification of the MID, Waferstage, Metroframe and FFA-OP modules. You will b"
         },
         {
             "title": "Operations Management Intern",
@@ -20522,18 +20270,6 @@
             "description": "This role focuses on independent evaluation and controlled experimentation, separate from core model development, to support evidence generation and safe iteration., Design, build, and operate a hybrid evaluation and test environment for CXR VLM/LLM models, enabling systematic testing of model functionality, edge cases, and performance across findings without interfering with the main development"
         },
         {
-            "title": "Intern",
-            "company": "HortiHeroes",
-            "location": "Eindhoven",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-10-01",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.nationalevacaturebank.nl/vacature/62ded083-5a4f-4b05-8516-63f4d39ad6f8/intern",
-            "description": ""
-        },
-        {
             "title": "Productionworker Fulltime | 3 shifts | Bavaria (119784002)",
             "company": "Olympia Uitzendbureau",
             "location": "Lieshout",
@@ -21146,18 +20882,6 @@
             "description": "At TNO, we're pushing the limits of this technology. Our new project focuses on incorporating self-assembling materials and metal oxide layers into tandem devices. The goal? To boost performance and stability-two key ingredients to bring these novel solar cells from lab to rooftop. What will be your role? As an intern, you'll become an essential part of our innovation team. Your main missio"
         },
         {
-            "title": "PhD in Trustworthy LLM-Enabled Ecosystems: From Requirements to Architecture",
-            "company": "Eindhoven University of Technology",
-            "location": "Eindhoven",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-09-24",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.careerjet.nl/jobad/nlfe2a17c21f00df3d784e6840638af7b8",
-            "description": "Large Language Models are increasingly becoming part of systems in which people, organizations, software systems and AI-enabled services work together. As these systems become more open and AI is given more responsibility, new questions arise. Who needs to trust whom, or what? What are they trusting them to do? Under what conditions are they willing to do so? And what does this mean for the requir"
-        },
-        {
             "title": "Planner / Work Planner",
             "company": "AGK-Jobs Personeelsdiensten B.V.",
             "location": "Helmond",
@@ -21218,18 +20942,6 @@
             "description": ""
         },
         {
-            "title": "Production worker",
-            "company": "AGK-Jobs Personeelsdiensten B.V.",
-            "location": "Someren",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-09-23",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.werk.nl/nl/vacatures/71454429",
-            "description": ""
-        },
-        {
             "title": "Assembly Technician High-Tech",
             "company": "Xelvin",
             "location": "Eindhoven",
@@ -21264,42 +20976,6 @@
             "featured": false,
             "url": "https://www.adzuna.nl/details/5895452009",
             "description": ""
-        },
-        {
-            "title": "Technical assistant",
-            "company": "",
-            "location": "Eindhoven",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-09-23",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.werk.nl/nl/vacatures/71447145",
-            "description": "In your role as WGP Technical assistant you will work at the concept creation lab at Signify. This department is responsible for prototyping and engineering install field set ups and early samples. You will be prototyping electrical with electronics assignments."
-        },
-        {
-            "title": "CTI Intern",
-            "company": "Signify International B.V.",
-            "location": "Eindhoven",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-09-23",
-            "language": "en",
-            "featured": false,
-            "url": "https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Mechanical-Engineer-Intern--3D-Printing---Product-Design-_365677",
-            "description": "This is an exciting job opportunity for you to light the way as a CTI Intern in Eindhoven with Signify. As a CTI Intern you will: * Handling cyber alerts * Investigating threats * Providing reports to stakeholders * Presenting what we do to the bigger team of security corp, * Continuous mentoring and feedback throughout your internship. * Internship allowance; the exact am"
-        },
-        {
-            "title": "Philips Hue Channel Marketing Intern - Benelux Consumer Marketing",
-            "company": "Signify International B.V.",
-            "location": "Eindhoven",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-09-23",
-            "language": "en",
-            "featured": false,
-            "url": "https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Philips-Hue-Channel-Marketing-Intern---Benelux-Consumer-Marketing_366382",
-            "description": "* Actively take part in the development and execution of in-store point-of-sales (POS) materials for Philips Hue, Philips LED, and WiZ at retail stores. * Analyze digital product & brand content in the online domain of key retailers, propose improvements, provide implementation support, and optimize for search engines. * Set up sponsored campaigns for pushing our brand at several Marketp"
         },
         {
             "title": "AI Senior Systems Engineer (AI for RAMS & Systems Engineering)",
@@ -22106,18 +21782,6 @@
             "description": "Lead end-to-end DUV system installations, coordinating technical teams and stakeholders to ensure quality, timely delivery and customer success., Start as an International System Install Coordinator in Veldhoven! In this role, you will be responsible for coordinating advanced ASML DUV system installations at customer locations worldwide. You will manage the complete installation process, from prep"
         },
         {
-            "title": "Production Planner",
-            "company": "Van Hoorn Carbide",
-            "location": "Weert",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-09-07",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.hoorn-carbide.com/vacature-production-planner/",
-            "description": "Harvey Performance Company manufactures consumable precision cutting tools for industrial customers. We are seeking an experienced Production Planner to own production scheduling and material planning across our manufacturing operations. This role is responsible for translating demand forecasts and customer orders into achievable production schedules, ensuring material and capacity availabilit"
-        },
-        {
             "title": "Assembly Technician",
             "company": "The Works",
             "location": "Veldhoven",
@@ -22200,18 +21864,6 @@
             "featured": false,
             "url": "https://www.vacatureplaats.nl/vacature/production-worker-eindhoven-olympia-E1326842887",
             "description": "Looking for a stable job where you can make a difference? Join CleanLease in Eindhoven as a Production Worker and help ensure hospitals and healthcare facilities receive clean, fresh linen every day! What will you do? + Sort and process incoming laundry + Prepare clean textiles for delivery + Keep your workplace clean and organized + Work together wit"
-        },
-        {
-            "title": "Software Engineer",
-            "company": "Sioux",
-            "location": "Eindhoven",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-09-03",
-            "language": "en",
-            "featured": false,
-            "url": "https://vacancy.sioux.eu/vacancies/vacancy_software_engineer_c_c_java_343474_31.html",
-            "description": "From our office in Eindhoven and sometimes at our clients' premises you like to keep yourself busy with: * Developing software using C# / C++ and / or JAVA * Operating in an agile development environment * Maintaining (code) quality by reviewing and testing the software * Improving yourself as a software engineer, * Flexible 32-40 hour working week, with room to work from home."
         },
         {
             "title": "Logistics employee (Quality controller)",
@@ -22310,18 +21962,6 @@
             "description": "As an Assembly Engineer, you ensure that our production processes operate efficiently. You solve technical issues, support operators on the shop floor, and contribute to continuous improvement. What You Will Do * Troubleshoot and resolve production issues quickly to minimize downtime * Support operators on the shop floor with technical questions and problems * Monitor process pe"
         },
         {
-            "title": "assembly technician MR Components day shift",
-            "company": "Randstad",
-            "location": "Best",
-            "province": "Province of Noord-Brabant",
-            "region": "Brainport Eindhoven region",
-            "date": "2026-09-02",
-            "language": "en",
-            "featured": false,
-            "url": "https://www.werk.nl/nl/vacatures/71753448",
-            "description": "Working on advanced medical equipment that saves lives around the world? As an Assembly Technician MR Components at Philips in Best, you will make the difference. You build crucial parts for MRI systems. You will work a pleasant day-shift schedule and earn between €3,200 and €3,500 gross per month. At Philips Healthcare, you will get a varied role, growth opportunities, and substantial"
-        },
-        {
             "title": "Deputy Calibration Lab Manager",
             "company": "Fortive Corporation",
             "location": "Eindhoven",
@@ -22404,6 +22044,18 @@
             "featured": false,
             "url": "https://vacant.nl/vacature/details/50347700/analog-mixed-signal-validation-engineer/eindhoven.html",
             "description": "* Validate complex data converter IPs (such as ADCs) used in automotive radar systems * Develop automation and validation code for analog mixed-signal and RF setups * Create and review validation plans, test cases, and technical specifications * Execute validation plans in alignment with cross-functional teams * Analyze, document, and present validation results to stakeholders"
+        },
+        {
+            "title": "Apprentice/Trainee",
+            "company": "NH Hotels",
+            "location": "Eindhoven",
+            "province": "Province of Noord-Brabant",
+            "region": "Brainport Eindhoven region",
+            "date": "2026-09-02",
+            "language": "en",
+            "featured": false,
+            "url": "https://www.jobbird.com/nl/vacature/25492239-apprentice-food-beverage-full-time-nh-collection-eindhoven-centre",
+            "description": "As a Front Office Intern, you are one of the key representatives of the hotel and play an important role in creating a memorable guest experience. After a structured training period, you will independently handle check-ins and check-outs, while managing essential administrative tasks to ensure smooth Front Office operations. You will maintain close contact with guests, answer their questions, a"
         },
         {
             "title": "Postdoc In Algebraic Graph Theory and Applications",
